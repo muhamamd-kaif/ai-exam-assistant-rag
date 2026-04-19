@@ -1,7 +1,7 @@
 from fastapi import FastAPI, UploadFile, File
 import shutil
 import os
-from .rag import *
+from rag import *
 
 app = FastAPI()
 
